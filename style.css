@@ -50,7 +50,6 @@ body{
 
 /* 陰影（Elevation） */
 --shadow-soft: rgba(0,0,0,0.05);
---shadow-medium: rgba(0,0,0,0.12);
 --shadow-strong: rgba(0,0,0,0.25);
 
 /* 自然系綠陰影（特色） */
